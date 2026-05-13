@@ -73,12 +73,25 @@ In rural India, the lack of reliable transport information is a significant barr
 
 ```mermaid
 graph TD
-    A[Student App] -->|Real-time Pings| B(Firebase Realtime DB)
-    C[Driver/Admin App] -->|Route Updates| B
-    B -->|Live Data Sync| A
-    A -->|Cache| D[(Room Database)]
-    D -->|Offline View| A
-    E[Cloud Functions] -->|Push Notifications| A
+    subgraph "Frontend Layer"
+        A[Student App]
+        B[Admin Panel]
+    end
+
+    subgraph "Communication"
+        C{Firebase Realtime DB}
+    end
+
+    subgraph "Storage & Services"
+        D[(Room Database)]
+        E[Cloud Functions]
+    end
+
+    A <-->|Live Pings/Sync| C
+    B -->|Route Management| C
+    A <-->|Offline Cache| D
+    C -->|Triggers| E
+    E -->|Push Notifications| A
 ```
 
 ---
@@ -148,25 +161,56 @@ Vidya-Vahini/
 
 ## 📸 Screenshots
 
-### User Experience & Onboarding
+### 🛡️ Onboarding & Safety First
+*Ensuring every student knows how to use the app and stay safe during their commute.*
+
 <p align="center">
-  <img src="ScreenShots/1.png" width="30%" />
-  <img src="ScreenShots/2.png" width="30%" />
-  <img src="ScreenShots/4.png" width="30%" />
+  <img src="ScreenShots/1.png" width="23%" title="Role Selection" />
+  <img src="ScreenShots/2.png" width="23%" title="Welcome Dialog" />
+  <img src="ScreenShots/3.png" width="23%" title="Onboarding: Tracking" />
+  <img src="ScreenShots/4.png" width="23%" title="Onboarding: Safety" />
 </p>
 
-### Live Tracking & Localization
+---
+
+### 📍 Real-Time Tracking & Live Status
+*Dynamic route lists and vertical timelines showing real-time bus progress.*
+
 <p align="center">
-  <img src="ScreenShots/8.png" width="30%" />
-  <img src="ScreenShots/10.png" width="30%" />
-  <img src="ScreenShots/7.png" width="30%" />
+  <img src="ScreenShots/5.png" width="31%" title="Route List" />
+  <img src="ScreenShots/8.png" width="31%" title="Live Progress View" />
+  <img src="ScreenShots/10.png" width="31%" title="Status: Bus is Here" />
 </p>
 
-### Route Management & Settings
+---
+
+### 🌐 Localization & Personalization
+*Support for 10+ Indian languages and emergency contact configuration.*
+
 <p align="center">
-  <img src="ScreenShots/5.png" width="30%" />
-  <img src="ScreenShots/9.png" width="30%" />
-  <img src="ScreenShots/6.png" width="30%" />
+  <img src="ScreenShots/7.png" width="31%" title="Language Selection" />
+  <img src="ScreenShots/6.png" width="31%" title="Settings & Profile" />
+  <img src="ScreenShots/9.png" width="31%" title="Stop Selection" />
+</p>
+
+---
+
+### ⚠️ Incident Reporting & Safety Notifications
+*Immediate alerts for breakdowns and safe-reach confirmation for parents.*
+
+<p align="center">
+  <img src="ScreenShots/11.png" width="31%" title="Safe Reach Notification" />
+  <img src="ScreenShots/12.png" width="31%" title="Reporting Breakdown" />
+  <img src="ScreenShots/13.png" width="31%" title="Urgent Breakdown Alert" />
+</p>
+
+---
+
+### 🔑 Powerful Administrative Control
+*A dedicated panel for managing transport logistics in real-time.*
+
+<p align="center">
+  <img src="ScreenShots/14.png" width="60%" title="Admin Management Panel" />
 </p>
 
 ---
