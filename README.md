@@ -1,6 +1,6 @@
 # Vidya-Vahini: The Student Commute Buddy 🚌
 
-![Vidya-Vahini Banner](file:///C:/Users/SIDDU/.gemini/antigravity/brain/1c517f8c-dd23-416e-936e-e5a32598d47c/vidya_vahini_banner_1778649712380.png)
+![Vidya-Vahini Banner](ScreenShots/Banner.png)
 
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9.0-blue.svg)](https://kotlinlang.org)
@@ -21,7 +21,7 @@ Vidya-Vahini (meaning *Carrier of Knowledge*) is a professional-grade, mission-d
 - [Getting Started](#-getting-started)
 - [Usage Guide](#-usage-guide)
 - [Project Structure](#-project-structure)
-- [Roadmap](#-roadmap)
+- [Screenshots](#-screenshots)
 - [FAQ](#-faq)
 - [Contributing](#-contributing)
 - [License](#-license)
@@ -148,16 +148,26 @@ Vidya-Vahini/
 
 ## 📸 Screenshots
 
-![Vidya-Vahini Mockup](file:///C:/Users/SIDDU/.gemini/antigravity/brain/1c517f8c-dd23-416e-936e-e5a32598d47c/vidya_vahini_mockup_1778649728675.png)
+### User Experience & Onboarding
+<p align="center">
+  <img src="ScreenShots/1.png" width="30%" />
+  <img src="ScreenShots/2.png" width="30%" />
+  <img src="ScreenShots/4.png" width="30%" />
+</p>
 
----
+### Live Tracking & Localization
+<p align="center">
+  <img src="ScreenShots/8.png" width="30%" />
+  <img src="ScreenShots/10.png" width="30%" />
+  <img src="ScreenShots/7.png" width="30%" />
+</p>
 
-## 🛣 Roadmap
-
-- [ ] **AI-Powered Predictions**: Use historical data to predict bus arrival even when pings are low.
-- [ ] **Seat Availability**: Crowdsourced seat density reporting.
-- [ ] **School Integration**: Direct portal for school administrators to monitor student commutes.
-- [ ] **iOS Version**: Expansion to cross-platform using Kotlin Multiplatform.
+### Route Management & Settings
+<p align="center">
+  <img src="ScreenShots/5.png" width="30%" />
+  <img src="ScreenShots/9.png" width="30%" />
+  <img src="ScreenShots/6.png" width="30%" />
+</p>
 
 ---
 
