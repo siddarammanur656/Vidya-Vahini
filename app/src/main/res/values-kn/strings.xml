@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">ವಿದ್ಯಾವಾಹಿನಿ</string>
+    <string name="bus_crossed_bridge">ಬಸ್ ಸೇತುವೆಯನ್ನು ದಾಟಿದೆ</string>
+    <string name="bus_expected_in">ಬಸ್ ನಿರೀಕ್ಷಿತ ಸಮಯ %1$d ನಿಮಿಷಗಳಲ್ಲಿ</string>
+    <string name="report_breakdown">ಸ್ಥಗಿತವನ್ನು ವರದಿ ಮಾಡಿ</string>
+    <string name="safe_reach">ಸುರಕ್ಷಿತ ತಲುಪುವಿಕೆ</string>
+    <string name="bus_passed">ಬಸ್ ಹಾದುಹೋಗಿದೆ</string>
+    <string name="waiting_for_data">ಡೇಟಾಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ...</string>
+    <string name="location_label">ಸ್ಥಳ: %1$s</string>
+    <string name="status_label">ಸ್ಥಿತಿ: %1$s</string>
+    <string name="last_updated_label">ಕೊನೆಯ ಅಪ್‌ಡೇಟ್: %1$s</string>
+    <string name="breakdown_alert_title">ತುರ್ತು: ಬಸ್ ಸ್ಥಗಿತ</string>
+    <string name="breakdown_alert_msg">%1$s ಬಸ್ ಸ್ಥಗಿತಗೊಂಡಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ದಯವಿಟ್ಟು ಪರ್ಯಾಯ ಸಾರಿಗೆಗಾಗಿ ಕಾಯಿರಿ ಅಥವಾ ಆಡಳಿತವನ್ನು ಸಂಪರ್ಕಿಸಿ.</string>
+    <string name="rate_this_info">ಈ ಮಾಹಿತಿಯನ್ನು ರೇಟ್ ಮಾಡಿ</string>
+    <string name="how_accurate_eta">ETA ಎಷ್ಟು ನಿಖರವಾಗಿತ್ತು?</string>
+    <string name="language_settings">ಭಾಷಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="switch_language">ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ</string>
+    <string name="choose_role">ಮುಂದುವರಿಯಲು ನಿಮ್ಮ ಪಾತ್ರವನ್ನು ಆರಿಸಿ</string>
+    <string name="student">ವಿದ್ಯಾರ್ಥಿ</string>
+    <string name="student_desc">ಬಸ್‌ಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ ಮತ್ತು ETA ಪಡೆಯಿರಿ</string>
+    <string name="administrator">ನಿರ್ವಾಹಕರು</string>
+    <string name="admin_desc">ಮಾರ್ಗಗಳು ಮತ್ತು ನವೀಕರಣಗಳನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="admin_login">ನಿರ್ವಾಹಕರ ಲಾಗಿನ್</string>
+    <string name="admin_signup">ನಿರ್ವಾಹಕರ ಸೈನ್ ಅಪ್</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="signup">ಸೈನ್ ಅಪ್</string>
+    <string name="create_account">ಖಾತೆಯನ್ನು ರಚಿಸಿ</string>
+    <string name="email_hint">ಇಮೇಲ್ ವಿಳಾಸ</string>
+    <string name="password_hint">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="new_admin_prompt">ಹೊಸ ನಿರ್ವಾಹಕರು? ಇಲ್ಲಿ ಸೈನ್ ಅಪ್ ಮಾಡಿ</string>
+    <string name="already_have_account">ಈಗಾಗಲೇ ಖಾತೆಯನ್ನು ಹೊಂದಿದ್ದೀರಾ? ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="search_hint">ಮಾರ್ಗಗಳು ಅಥವಾ ಗ್ರಾಮಗಳನ್ನು ಹುಡುಕಿ...</string>
+    <string name="real_time_tracking">ನೈಜ-ಸಮಯದ ಕ್ಯಾಂಪಸ್ ಸಾರಿಗೆ ಟ್ರ್ಯಾಕಿಂಗ್</string>
+    <string name="administration">ಆಡಳಿತ</string>
+    <string name="open_admin_panel">ನಿರ್ವಾಹಕರ ಫಲಕವನ್ನು ತೆರೆಯಿರಿ</string>
+</resources>

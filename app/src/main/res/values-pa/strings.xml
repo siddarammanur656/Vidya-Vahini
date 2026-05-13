@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">ਵਿੱਦਿਆਵਾਹਿਨੀ</string>
+    <string name="bus_crossed_bridge">ਬੱਸ ਨੇ ਹੁਣੇ ਹੀ ਪੁਲ ਪਾਰ ਕੀਤਾ ਹੈ</string>
+    <string name="bus_expected_in">ਬੱਸ %1$d ਮਿੰਟ ਵਿੱਚ ਆਉਣ ਦੀ ਉਮੀਦ ਹੈ</string>
+    <string name="report_breakdown">ਬ੍ਰੇਕਡਾਊਨ ਦੀ ਰਿਪੋਰਟ ਕਰੋ</string>
+    <string name="safe_reach">ਸੁਰੱਖਿਅਤ ਪਹੁੰਚ ਗਏ</string>
+    <string name="bus_passed">ਬੱਸ ਲੰਘ ਚੁੱਕੀ ਹੈ</string>
+    <string name="waiting_for_data">ਡਾਟਾ ਦੀ ਉਡੀਕ ਹੈ...</string>
+    <string name="location_label">ਸਥਾਨ: %1$s</string>
+    <string name="status_label">ਸਥਿਤੀ: %1$s</string>
+    <string name="last_updated_label">ਆਖਰੀ ਅੱਪਡੇਟ: %1$s</string>
+    <string name="language_settings">ਭਾਸ਼ਾ ਸੈਟਿੰਗਾਂ</string>
+    <string name="switch_language">ਭਾਸ਼ਾ ਬਦਲੋ</string>
+    <string name="choose_role">ਜਾਰੀ ਰੱਖਣ ਲਈ ਆਪਣੀ ਭੂਮਿਕਾ ਚੁਣੋ</string>
+    <string name="student">ਵਿਦਿਆਰਥੀ</string>
+    <string name="student_desc">ਬੱਸਾਂ ਨੂੰ ਟ੍ਰੈਕ ਕਰੋ ਅਤੇ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ ਜਾਣੋ</string>
+    <string name="administrator">ਪ੍ਰਬੰਧਕ</string>
+    <string name="admin_desc">ਰੂਟ ਅਤੇ ਅੱਪਡੇਟ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ</string>
+    <string name="admin_login">ਪ੍ਰਬੰਧਕ ਲੌਗਇਨ</string>
+    <string name="login">ਲੌਗਇਨ</string>
+    <string name="signup">ਸਾਈਨ ਅੱਪ</string>
+    <string name="email_hint">ਈਮੇਲ ਪਤਾ</string>
+    <string name="password_hint">ਪਾਸਵਰਡ</string>
+    <string name="search_hint">ਰੂਟ ਜਾਂ ਪਿੰਡ ਖੋਜੋ...</string>
+    <string name="real_time_tracking">ਰੀਅਲ-ਟਾਈਮ ਕੈਂਪਸ ਟ੍ਰਾਂਸਪੋਰਟ ਟ੍ਰੈਕਿੰਗ</string>
+    <string name="administration">ਪ੍ਰਸ਼ਾਸਨ</string>
+    <string name="open_admin_panel">ਐਡਮਿਨ ਪੈਨਲ ਖੋਲ੍ਹੋ</string>
+</resources>

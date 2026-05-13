@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "routes": {
+      ".read": "auth != null",
+      "$routeId": {
+        "status": {
+          ".write": "auth != null"
+        },
+        "lastPing": {
+          ".write": "auth != null",
+          ".validate": "newData.hasChildren(['timestamp', 'stopIndex', 'lastKnownLocation']) && newData.child('timestamp').val() > (now - 300000)"
+        },
+        "$other": {
+          ".write": "root.child('users').child(auth.uid).child('isAdmin').val() === true"
+        }
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "isAdmin": {
+          ".write": false
+        }
+      }
+    }
+  }
+}

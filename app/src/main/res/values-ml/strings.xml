@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">വിദ്യാവാഹിനി</string>
+    <string name="bus_crossed_bridge">ബസ് ഇപ്പോൾ പാലം കടന്നു</string>
+    <string name="bus_expected_in">ബസ് %1$d മിനിറ്റിനുള്ളിൽ വരുമെന്ന് പ്രതീക്ഷിക്കുന്നു</string>
+    <string name="report_breakdown">തകരാർ റിപ്പോർട്ട് ചെയ്യുക</string>
+    <string name="safe_reach">സുരക്ഷിതമായി എത്തി</string>
+    <string name="bus_passed">ബസ് കടന്നുപോയി</string>
+    <string name="waiting_for_data">വിവരങ്ങൾക്കായി കാത്തിരിക്കുന്നു...</string>
+    <string name="location_label">സ്ഥലം: %1$s</string>
+    <string name="status_label">നില: %1$s</string>
+    <string name="last_updated_label">അവസാനം പുതുക്കിയത്: %1$s</string>
+    <string name="language_settings">ഭാഷാ ക്രമീകരണങ്ങൾ</string>
+    <string name="switch_language">ഭാഷ മാറ്റുക</string>
+    <string name="choose_role">തുടരുന്നതിന് നിങ്ങളുടെ റോൾ തിരഞ്ഞെടുക്കുക</string>
+    <string name="student">വിദ്യാർത്ഥി</string>
+    <string name="student_desc">ബസുകൾ ട്രാക്ക് ചെയ്യാനും എത്തുന്ന സമയം അറിയാനും</string>
+    <string name="administrator">അഡ്മിനിസ്ട്രേറ്റർ</string>
+    <string name="admin_desc">റൂട്ടുകളും അപ്‌ഡേറ്റുകളും നിയന്ത്രിക്കുക</string>
+    <string name="admin_login">അഡ്മിനിസ്ട്രേറ്റർ ലോഗിൻ</string>
+    <string name="login">ലോഗിൻ</string>
+    <string name="signup">സൈൻ അപ്പ്</string>
+    <string name="email_hint">ഇമെയിൽ വിലാസം</string>
+    <string name="password_hint">പാസ്‌വേഡ്</string>
+    <string name="search_hint">റൂട്ടുകളോ ഗ്രാമങ്ങളോ തിരയുക...</string>
+    <string name="real_time_tracking">തത്സമയ ക്യാമ്പസ് ഗതാഗത ട്രാക്കിംഗ്</string>
+    <string name="administration">ഭരണം</string>
+    <string name="open_admin_panel">അഡ്മിൻ പാനൽ തുറക്കുക</string>
+</resources>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">విద్యావాహిని</string>
+    <string name="bus_crossed_bridge">బస్సు ఇప్పుడే వంతెన దాటింది</string>
+    <string name="bus_expected_in">బస్సు %1$d నిమిషాల్లో వచ్చే అవకాశం ఉంది</string>
+    <string name="report_breakdown">బస్సు నిలిపివేతను నివేదించండి</string>
+    <string name="safe_reach">సురక్షితంగా చేరుకున్నాను</string>
+    <string name="bus_passed">బస్సు వెళ్ళిపోయింది</string>
+    <string name="waiting_for_data">డేటా కోసం వేచి ఉంది...</string>
+    <string name="location_label">ప్రాంతం: %1$s</string>
+    <string name="status_label">స్థితి: %1$s</string>
+    <string name="last_updated_label">చివరిగా అప్‌డేట్ చేయబడింది: %1$s</string>
+    <string name="language_settings">భాష సెట్టింగ్‌లు</string>
+    <string name="switch_language">భాషను మార్చండి</string>
+    <string name="choose_role">కొనసాగించడానికి మీ పాత్రను ఎంచుకోండి</string>
+    <string name="student">విద్యార్థి</string>
+    <string name="student_desc">బస్సులను ట్రాక్ చేయండి మరియు వచ్చే సమయాన్ని తెలుసుకోండి</string>
+    <string name="administrator">నిర్వాహకుడు</string>
+    <string name="admin_desc">రూట్లు మరియు అప్‌డేట్‌లను నిర్వహించండి</string>
+    <string name="admin_login">నిర్వాహకుడి లాగిన్</string>
+    <string name="login">లాగిన్</string>
+    <string name="signup">సైన్ అప్</string>
+    <string name="email_hint">ఈమెయిల్ చిరునామా</string>
+    <string name="password_hint">పాస్‌వర్డ్</string>
+    <string name="search_hint">రూట్లు లేదా గ్రామాల కోసం వెతకండి...</string>
+    <string name="real_time_tracking">రియల్ టైమ్ క్యాంపస్ రవాణా ట్రాకింగ్</string>
+    <string name="administration">నిర్వహణ</string>
+    <string name="open_admin_panel">అడ్మిన్ ప్యానెల్ తెరవండి</string>
+</resources>

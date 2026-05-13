@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "722682448950",
+    "firebase_url": "https://vidyavahini-6d13e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "vidyavahini-6d13e",
+    "storage_bucket": "vidyavahini-6d13e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722682448950:android:521cb20a890c24b73cdc97",
+        "android_client_info": {
+          "package_name": "com.example.vidyavahini"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "722682448950-64pl5n901oiq8d8g2918ksavou0c2mo7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAElUEd1Hof9HewfRILFTPks3VGA-8IWtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "722682448950-64pl5n901oiq8d8g2918ksavou0c2mo7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

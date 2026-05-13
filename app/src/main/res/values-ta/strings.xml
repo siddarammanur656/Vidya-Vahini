@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">வித்யாவாஹினி</string>
+    <string name="bus_crossed_bridge">பேருந்து இப்போதுதான் பாலத்தைக் கடந்தது</string>
+    <string name="bus_expected_in">பேருந்து %1$d நிமிடங்களில் வரும் என எதிர்பார்க்கப்படுகிறது</string>
+    <string name="report_breakdown">பழுது குறித்து புகார் செய்</string>
+    <string name="safe_reach">பாதுகாப்பாக சேர்ந்தேன்</string>
+    <string name="bus_passed">பேருந்து கடந்து சென்றுவிட்டது</string>
+    <string name="waiting_for_data">தகவலுக்காக காத்திருக்கிறது...</string>
+    <string name="location_label">இடம்: %1$s</string>
+    <string name="status_label">நிலை: %1$s</string>
+    <string name="last_updated_label">கடைசியாக புதுப்பிக்கப்பட்டது: %1$s</string>
+    <string name="language_settings">மொழி அமைப்புகள்</string>
+    <string name="switch_language">மொழியை மாற்றவும்</string>
+    <string name="choose_role">தொடர உங்கள் பொறுப்பைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="student">மாணவர்</string>
+    <string name="student_desc">பேருந்துகளைக் கண்காணித்து வரும் நேரத்தை அறியுங்கள்</string>
+    <string name="administrator">நிர்வாகி</string>
+    <string name="admin_desc">வழித்தடங்கள் மற்றும் புதுப்பிப்புகளை நிர்வகிக்கவும்</string>
+    <string name="admin_login">நிர்வாகி உள்நுழைவு</string>
+    <string name="login">உள்நுழை</string>
+    <string name="signup">பதிவு செய்</string>
+    <string name="email_hint">மின்னஞ்சல் முகவரி</string>
+    <string name="password_hint">கடவுச்சொல்</string>
+    <string name="search_hint">வழித்தடங்கள் அல்லது கிராமங்களைத் தேடுங்கள்...</string>
+    <string name="real_time_tracking">நிகழ்நேர வளாகப் போக்குவரத்து கண்காணிப்பு</string>
+    <string name="administration">நிர்வாகம்</string>
+    <string name="open_admin_panel">நிர்வாகக் குழுவைத் திறக்கவும்</string>
+</resources>

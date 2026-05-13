@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">વિદ્યાવાહિની</string>
+    <string name="bus_crossed_bridge">બસ હમણાં જ પુલ ઓળંગી ગઈ છે</string>
+    <string name="bus_expected_in">બસ %1$d મિનિટમાં આવવાની અપેક્ષા છે</string>
+    <string name="report_breakdown">બ્રેકડાઉન રિપોર્ટ કરો</string>
+    <string name="safe_reach">સુરક્ષિત પહોંચ્યા</string>
+    <string name="bus_passed">બસ નીકળી ગઈ છે</string>
+    <string name="waiting_for_data">માહિતીની રાહ જોવાય છે...</string>
+    <string name="location_label">સ્થળ: %1$s</string>
+    <string name="status_label">સ્થિતિ: %1$s</string>
+    <string name="last_updated_label">છેલ્લું અપડેટ: %1$s</string>
+    <string name="language_settings">ભાષા સેટિંગ્સ</string>
+    <string name="switch_language">ભાષા બદલો</string>
+    <string name="choose_role">આગળ વધવા માટે તમારી ભૂમિકા પસંદ કરો</string>
+    <string name="student">વિદ્યાર્થી</string>
+    <string name="student_desc">બસ ટ્રેક કરો અને આવવાનો સમય જાણો</string>
+    <string name="administrator">વહીવટકર્તા</string>
+    <string name="admin_desc">રૂટ અને અપડેટ્સ મેનેજ કરો</string>
+    <string name="admin_login">વહીવટકર્તા લોગિન</string>
+    <string name="login">લોગિન</string>
+    <string name="signup">સાઇન અપ</string>
+    <string name="email_hint">ઈમેલ સરનામું</string>
+    <string name="password_hint">પાસવર્ડ</string>
+    <string name="search_hint">રૂટ અથવા ગામ શોધો...</string>
+    <string name="real_time_tracking">રીઅલ-ટાઇમ કેમ્પસ ટ્રાન્સપોર્ટ ટ્રેકિંગ</string>
+    <string name="administration">વહીવટ</string>
+    <string name="open_admin_panel">એડમિન પેનલ ખોલો</string>
+</resources>

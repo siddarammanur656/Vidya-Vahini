@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">VidyaVahini</string>
+    <string name="bus_crossed_bridge">Bus just crossed the Bridge</string>
+    <string name="bus_expected_in">Bus expected in %1$d mins</string>
+    <string name="report_breakdown">Report Breakdown</string>
+    <string name="safe_reach">Safe-Reach</string>
+    <string name="bus_passed">Bus has passed</string>
+    <string name="waiting_for_data">Waiting for data...</string>
+    <string name="location_label">Location: %1$s</string>
+    <string name="status_label">Status: %1$s</string>
+    <string name="last_updated_label">Last Updated: %1$s</string>
+    <string name="breakdown_alert_title">URGENT: Bus Breakdown</string>
+    <string name="breakdown_alert_msg">The bus on %1$s has reported a breakdown. Please wait for an alternative transport or contact administration.</string>
+    <string name="rate_this_info">Rate this Info</string>
+    <string name="how_accurate_eta">How accurate was the ETA?</string>
+    <string name="language_settings">Language Settings</string>
+    <string name="switch_language">Switch Language</string>
+    <string name="choose_role">Choose your role to continue</string>
+    <string name="student">Student</string>
+    <string name="student_desc">Track buses and get ETA</string>
+    <string name="administrator">Administrator</string>
+    <string name="admin_desc">Manage routes and updates</string>
+    <string name="admin_login">Administrator Login</string>
+    <string name="admin_signup">Administrator Signup</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="create_account">Create Account</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="new_admin_prompt">New administrator? Sign up here</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="search_hint">Search routes or villages...</string>
+    <string name="real_time_tracking">Real-time campus transport tracking</string>
+    <string name="administration">ADMINISTRATION</string>
+    <string name="open_admin_panel">Open Admin Panel</string>
+</resources>

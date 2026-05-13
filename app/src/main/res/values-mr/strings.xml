@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">विद्यावाहिनी</string>
+    <string name="bus_crossed_bridge">बसने नुकताच पूल ओलांडला आहे</string>
+    <string name="bus_expected_in">बस %1$d मिनिटांत येण्याची शक्यता आहे</string>
+    <string name="report_breakdown">बिघाड कळवा</string>
+    <string name="safe_reach">सुरक्षित पोहोचलो</string>
+    <string name="bus_passed">बस निघून गेली आहे</string>
+    <string name="waiting_for_data">माहितीची प्रतीक्षा आहे...</string>
+    <string name="location_label">ठिकाण: %1$s</string>
+    <string name="status_label">स्थिती: %1$s</string>
+    <string name="last_updated_label">शेवटचे अपडेट: %1$s</string>
+    <string name="language_settings">भाषा सेटिंग्ज</string>
+    <string name="switch_language">भाषा बदला</string>
+    <string name="choose_role">पुढील कार्यवाहीसाठी तुमची भूमिका निवडा</string>
+    <string name="student">विद्यार्थी</string>
+    <string name="student_desc">बस ट्रॅक करा आणि आगमनाची वेळ जाणून घ्या</string>
+    <string name="administrator">प्रशासक</string>
+    <string name="admin_desc">मार्ग आणि अपडेट व्यवस्थापित करा</string>
+    <string name="admin_login">प्रशासक लॉगिन</string>
+    <string name="login">लॉगिन</string>
+    <string name="signup">साइन अप</string>
+    <string name="email_hint">ईमेल पत्ता</string>
+    <string name="password_hint">पासवर्ड</string>
+    <string name="search_hint">मार्ग किंवा गावे शोधा...</string>
+    <string name="real_time_tracking">रिअल-टाइम कॅम्पस वाहतूक ट्रॅकिंग</string>
+    <string name="administration">प्रशासन</string>
+    <string name="open_admin_panel">अॅडमिन पॅनेल उघडा</string>
+</resources>
